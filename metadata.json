@@ -1,0 +1,6 @@
+{
+  "name": "AmarBazar BD",
+  "description": "Bangladesh multi-category online shopping marketplace with Flash Sales, Cash on Delivery, bKash and Nagad checkout, AI Shopping Advisor, and Seller Center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
